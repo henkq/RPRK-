@@ -1,0 +1,6 @@
+{
+  "name": "RPRK Monitor — Dashboard Monitoring & Pelaporan Risiko",
+  "description": "Aplikasi web interaktif untuk monitoring real-time, analitik, ekspor laporan PDF & Excel, dan manajemen pengguna RPRK.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
